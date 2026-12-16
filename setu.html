@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="How I translated system integrator feedback into requirements and a prototype at Trexsify." name="description"/><link href="https://jayeshpariharr.github.io/portfolio/setu.html" rel="canonical"/><meta content="Setu · B2B telematics marketplace | Jayesh Parihar" property="og:title"/><meta content="How I translated system integrator feedback into requirements and a prototype at Trexsify." property="og:description"/><meta content="website" property="og:type"/><meta content="https://jayeshpariharr.github.io/portfolio/setu.html" property="og:url"/><title>Setu · B2B telematics marketplace | Jayesh Parihar</title><link href="assets/css/portfolio-review.css" rel="stylesheet"/><style>
+.site-header{background:var(--surface)}
+.navlinks{gap:clamp(18px,3.2vw,54px)}
+.navlinks a{font-weight:500;color:var(--muted)}
+.navlinks a[aria-current],.navlinks a:hover{color:var(--accent)}
+.navright{display:flex;align-items:center;gap:15px}
+.navright a{display:grid;place-items:center;color:var(--muted);min-height:44px;min-width:30px}
+.navright a:hover{color:var(--accent)}
+.navright .theme{font-size:13px;border:none}
+body{min-height:100svh;display:flex;flex-direction:column}
+main.wrap{flex:1;width:100%}
+main>.section:first-child{border-top:0}
+.section h1{font:normal clamp(37px,4.3vw,60px)/1.07 Georgia,serif;letter-spacing:-.05em;margin:10px 0 20px}
+.intro{padding-block:clamp(34px,7vh,90px)}
+@media(max-width:850px){
+.nav{min-height:64px}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:12px 20px;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+.navlinks.open{display:flex}.menu{display:block}.navright{width:100%;gap:10px}.navright .theme{margin-left:auto}.navright:before{content:'Jayesh Parihar';font-weight:700;margin-right:auto}}
+@media(max-width:410px){.navright:before{content:'JP.'}.navright{gap:6px}}
+</style><style>
+:root{--bg:#f9f8f4;--ink:#162e29;--muted:#505e59;--accent:#126752;--soft:#dfede5;--line:#dcded6;--max:1230px}
+[data-theme=dark]{--bg:#10211e;--ink:#f7f6ef;--muted:#b9cdc5;--accent:#a2e5c9;--soft:#254a3f;--line:#36534a;--surface:#182e29}
+body{font-family:Arial,sans-serif}
+.site-header,.navlinks.open{background:var(--bg)}
+.nav{min-height:84px}.navlinks{gap:clamp(16px,2.1vw,34px)}
+.navlinks a{font-size:15px;font-weight:400}.navlinks a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:9px;text-decoration-thickness:2px}
+.signature{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font:bold 21px Georgia;letter-spacing:-.8px;white-space:nowrap}
+.signature span{background:var(--ink);color:var(--bg);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:italic 21px Georgia}
+.navright{display:flex;gap:12px;align-items:center}.navright .theme{color:var(--ink);font-size:13px}
+.section h1,.section h2,.casehero h1,.study h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em}
+.study{border:1px solid var(--line);border-radius:18px;padding:4%}.lab,.study+.study .lab{background:#dfede5}.study+.study .lab{background:#efe6d9}
+.btn,.btn.primary,.switch button,.switch button[aria-pressed=true]{border:1px solid var(--line);box-shadow:none;border-radius:9px;font-size:15px;padding:12px 18px}
+.btn.primary,.switch button[aria-pressed=true]{background:#125644;color:white;border-color:#125644}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 14px #123a2a1f}
+.eyebrow{font:600 12px/1.6 Arial,sans-serif;letter-spacing:.12em;color:var(--accent)}
+#main.landing{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding-block:50px}
+.identity{display:flex;align-items:center;gap:16px}
+.identity img{width:78px;height:78px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}
+.identity b{display:block;font-size:18px}.identity small{font-size:14px;color:var(--muted)}
+.identity small:before{content:'';display:inline-block;background:#43926d;width:8px;height:8px;margin-right:7px;border-radius:50%}
+.story h1{font:400 clamp(46px,4.7vw,70px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:30px 0 22px}
+.story i{color:var(--accent)}
+.story p{font:18px/1.6 Arial,sans-serif;color:var(--muted);max-width:46ch;margin:0}
+.story .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.spot{background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #183a2e09}
+.stage{padding:26px 7% 40px;background-color:#dbece1;background-image:radial-gradient(#1f665529 .85px,transparent .9px);background-size:13px 13px;color:#163c32}
+.stage.alt{background-color:#f1e5d4}
+.bar,.casefoot,.task,.byline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{font-size:11px;font-weight:bold;letter-spacing:.14em}
+.mock{background:white;margin:28px auto 0;border-radius:14px;box-shadow:0 12px 24px #163c321a,0 2px 5px #163c3212;max-width:365px;padding:22px;font-size:14px;line-height:1.45}
+.mock b{font-size:19px;display:block;margin:12px 0 5px;letter-spacing:-.4px}
+.task{border-top:1px solid #e2e8e5;margin-top:18px;padding-top:15px;color:#53645e;font-size:13px}
+.task strong{background:#e5f4ea;padding:6px 11px;border-radius:6px;color:#19533f}
+.byline{justify-content:start;color:#52645f;font-size:13px}
+.byline span{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#ece8ff;color:#6848c9;font-size:22px}
+.casecopy{padding:28px 7% 30px}
+.casecopy h2{font:normal clamp(29px,2.5vw,37px)/1.11 Georgia;letter-spacing:-.04em;margin:10px 0 12px}
+.casecopy p{color:var(--muted);line-height:1.55;margin:0}
+.casefoot{margin-top:24px}.casefoot a{font-weight:bold;font-size:15px}
+.casefoot button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:20px}
+.casefoot button:hover{background:var(--soft)}
+@media(max-width:980px){.signature{font-size:0;gap:0}.navlinks{gap:14px}.navright{gap:5px}}
+@media(max-width:850px){.nav{min-height:68px}.navright:before{display:none}.navright{width:auto;gap:10px}.navlinks{top:68px}.navlinks.open{gap:0}.navlinks a[aria-current]{text-decoration:none}#main.landing{grid-template-columns:1fr;gap:38px;max-width:620px;padding-block:35px}.story h1{font-size:clamp(38px,8.9vw,57px)}.story p{font-size:16px}.stage{padding:21px 5% 27px}.mock{padding:16px}.casecopy{padding:23px}.identity img{width:62px;height:62px}.story .btn{padding:11px 14px;font-size:14px}.footer .wrap{gap:10px}.footer span:nth-child(2){display:none}}
+</style>
+<link rel="stylesheet" href="assets/css/brand.css"><style>body .nav .signature{font-size:clamp(16px,1.7vw,21px);letter-spacing:-.03em;line-height:1.15}body .navright:before{display:none}@media(max-width:980px){body .nav .signature{white-space:normal;max-width:77px;font-size:16px}}@media(max-width:850px){body .nav .signature{max-width:none}}@media(max-width:460px){body .nav .signature{max-width:65px;font-size:15px}}</style><style>.article,.case-layout>*{min-width:0}.walk{background:#0b2044;color:white;padding:clamp(14px,3vw,28px);border-radius:20px;margin:22px 0}.walk h3,.walk p,.walk strong,.walk b,.walk small{color:inherit}.walk small{letter-spacing:.06em;color:#bed5ff}.walk button{background:#24416e;color:white;border:1px solid #56739d;font:inherit;font-size:14px;padding:9px 12px;border-radius:10px;cursor:pointer}.walk button:hover,.walk button[aria-pressed=true],.walk button:focus-visible{background:#cdf2ed;color:#07293b}.steps,.rates{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.panel{background:#142f57;border-radius:14px;padding:18px}.panel[hidden]{display:none}.rates span{flex:1;padding:8px;border-radius:8px;font-size:14px}.rates .active{background:#cdf2ed;color:#07293b}.walk input{display:block;width:100%;accent-color:#70e7cf;margin:16px 0}.walk #total{font-size:19px;color:#96f4de;font-weight:700}.walk h3{margin:12px 0}.article h3{font-size:20px}.walk button{min-height:42px}</style></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><nav aria-label="Main navigation" class="wrap nav"><a class="signature" href="index.html" aria-label="Jayesh Parihar home">Jayesh Parihar</a><div class="navlinks" id="navlinks"><a href="index.html">Home</a><a href="index.html#work" rel="noopener">Projects</a><a href="index.html#experience" rel="noopener">Experience</a><a href="index.html#about" rel="noopener">About</a><a href="index.html#resume" rel="noopener">Resume</a><a href="index.html#contact" rel="noopener">Contact</a></div><div class="navright"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/jayeshparihar" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="4" cy="4" r="2.2"/><path d="M2 8h4v14H2zM9 8h4v2q1-2.4 4.3-2.4Q22 7.6 22 14v8h-4v-7.5q0-3-2.4-3Q13 11.5 13 15v7H9z"/></svg></a><button aria-label="Switch theme" class="theme" id="theme" type="button">Dark</button> <button aria-controls="navlinks" aria-expanded="false" aria-label="Menu" class="menu" id="menu" type="button">Menu</button></div></nav></header><main class="wrap" id="main"><div class="casehero"><a class="back" href="index.html#work" rel="noopener">← All product work</a><p class="eyebrow">Setu · Industry project · Trexsify Techglobe</p><h1>Choosing the right tracker for a fleet</h1><p class="lead">How I turned feedback from system integrators into product requirements and a clickable prototype for a B2B telematics marketplace.</p><div class="case-meta"><span><strong>Role</strong> · Product &amp; Business Development</span><span><strong>Period</strong> · Apr 2026 – Present</span></div></div><div class="metrics"><div class="metric"><strong>50+</strong><span>System integrators consulted</span></div><div class="metric"><strong>12</strong><span>Prioritised requirements</span></div><div class="metric"><strong>~1 month</strong><span>Time to ship updates with the team</span></div></div><div class="case-layout"><nav aria-label="Case study contents" class="toc"><strong>In this case study</strong><a href="#context">Context & objective</a><a href="#research">Discovery & requirements</a><a href="#journey">Buyer journey</a><a href="#trade">Decisions & trade-offs</a><a href="#delivery">What I delivered</a><a href="#measure">How I’d measure success</a></nav><article class="article"><section id="context"><h2>Context & objective</h2><p>A fleet customer needs trackers for eleven vehicles. A system integrator has to answer two questions before quoting. Will the device work with the fleet’s software? What will eleven units cost?</p><p>Setu brings together hardware, software solutions, fuel cards, FASTag and financing. I’ll follow one hardware decision through the marketplace. The fleet is an illustrative example.</p><div class="note"><p>My role at Trexsify Techglobe spans customer discovery, requirements, prototyping and delivery coordination. The walkthrough shows the team’s product. My contributions are described separately below.</p></div></section><section id="research"><h2>Discovery & requirements</h2><p>I spoke with more than 50 system integrators during visits and demos. I compared what they told me with complaints and support tickets to identify problems that kept coming up.</p><p>I wrote a product requirements document with 12 prioritised requirements. For each workflow, user stories described the task, acceptance criteria made the expected behaviour testable, and delivery risks gave the team questions to resolve.</p></section><section id="journey"><h2>Buyer journey</h2><h3>How would I find the right tracker?</h3><p>An integrator can enter Setu from the cart icon in Trakzee. Someone who knows the device type can open Vehicle Tracking Devices. Someone starting with a fleet problem can browse Solutions or use search.</p><p>In Hardware, the buyer can narrow the catalogue to wired, OBD, CAN bus or AIS devices. The listing shows connectivity and certification tags. The detail page adds stock, supported applications and plan information.</p>
+<div class="walk"><small>SETU &nbsp; / &nbsp; INTERACTIVE WALKTHROUGH</small><h3>Quote a fleet of 11 vehicles</h3><div class="steps"><button type="button" aria-pressed="true" data-step="0">1. Find a device</button><button type="button" aria-pressed="false" data-step="1">2. Check fit</button><button type="button" aria-pressed="false" data-step="2">3. Review cost</button></div>
+<div class="panel"><strong>Hardware → Vehicle Tracking Devices</strong><p>The fleet needs an AIS device. Narrow the list before reading individual specifications.</p><button type="button" data-step="1">View AIS GPS device →</button></div>
+<div class="panel" hidden><strong>AIS GPS device · Standard plan</strong><p>4G connectivity · Embedded SIM · GPS and NavIC</p><p>Supported application <b>Trakzee</b><br>Availability <b>In stock</b></p><button type="button" data-step="2">Estimate hardware cost →</button></div>
+<div class="panel" hidden><strong>Try moving from 10 to 11 units</strong><p>Illustrative rates in ₹ per device</p><div class="rates"><span>1–10<br><b>₹1,000</b></span><span>11–100<br><b>₹950</b></span><span>101+<br><b>₹900</b></span></div><label for="qty">Devices &nbsp; <output id="count">10</output></label><input id="qty" type="range" min="1" max="120" value="10"><div class="steps"><button type="button" data-qty="1">1</button><button type="button" data-qty="10">10</button><button type="button" data-qty="11">11</button><button type="button" data-qty="100">100</button><button type="button" data-qty="101">101</button></div><p aria-live="polite" id="total"></p><small>Taxes and shipping excluded</small></div></div><p class="small">Recreated for this portfolio with sample prices. This example runs locally and cannot place an order.</p></section><section id="trade"><h2>Decisions & trade-offs</h2><h3>Show the unit price and the subtotal together</h3><p>When the quantity crosses a pricing tier, the rate can change for every device. In the example above, ten devices cost ₹10,000. Eleven cost ₹10,450. The buyer adds one device, yet the subtotal rises by only ₹450. Showing the new rate beside the quantity makes that change easier to explain.</p><h3>Keep compatibility visible</h3><p>A lower price means little if the tracker cannot connect to the customer’s software. I’d keep the supported application beside the plan selector and let the buyer expand secondary specifications.</p></section><section id="delivery"><h2>What I delivered</h2><p>I built a clickable prototype in Claude Code and presented it to senior stakeholders. The design team adopted it as the final interface reference. I coordinated customer requirements with our development partner and worked with engineering, design and AI teams to ship updates and initial AI features in about a month.</p><div class="note"><p><b>Example acceptance check</b> · Switching from one unit to a higher tier should update the final quantity, per-device rate and subtotal together. Switching back should restore all three. I verified both directions in the demo before checkout.</p></div></section><section id="measure"><h2>How I’d measure success</h2><p><strong>Primary measure</strong> · Of the sessions that view a hardware detail page, what share add a compatible device to the cart in the same session? I’d count compatibility only when the intended application is known and supported, and report unknown cases separately.</p><p><strong>Experiment</strong> · Compare the current detail page with a version that repeats the supported application and active price tier next to the subtotal. Randomise by integrator account to keep repeat visits consistent.</p><p><strong>Guardrails</strong> · Track immediate cart removals, quantity corrections and compatibility-related support requests. These are proposed measures. I don’t have a measured conversion lift to report.</p></section><div class="case-nav"><a href="index.html#work" rel="noopener">← All work</a><a href="naukri.html" rel="noopener">Next: Naukri →</a></div></article></div></main><footer class="footer"><div class="wrap"><span>© 2026 Jayesh Parihar</span><span>Product management · Vapi, India</span><a href="https://www.linkedin.com/in/jayeshparihar">LinkedIn</a></div></footer><script defer="" src="assets/js/portfolio-review.js"></script><style>
+html{scroll-padding-top:96px;scroll-behavior:smooth}
+#main>.landing{min-height:min(790px,calc(100svh - 85px))}
+#main>.landing,.story,.spot,.study>*{min-width:0}
+#work>h2{margin-top:10px}
+#main .section{padding-block:clamp(42px,6vw,84px)}
+.site-header:after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--accent);transform-origin:left;transform:scaleX(var(--progress,0))}
+.navlinks a{transition:color .2s}
+.navlinks a[aria-current]{font-weight:600}
+.article section{scroll-margin-top:0}
+@media(max-width:850px){#main>.landing{min-height:auto;margin:auto}#main>.section{max-width:620px;margin:auto}html{scroll-padding-top:78px}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes enterView{from{opacity:.05;transform:translateY(23px)}to{opacity:1;transform:none}}
+.rise{animation:enterView .62s cubic-bezier(.22,.8,.28,1) backwards}
+.rise:nth-child(2):is(.more,.metric){animation-delay:.08s}
+.rise:nth-child(3):is(.more,.metric){animation-delay:.16s}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+(()=>{
+const motion=matchMedia('(prefers-reduced-motion: no-preference)')
+if(motion.matches && 'IntersectionObserver' in window){
+ const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){
+    io.unobserve(e.target)
+    if(e.boundingClientRect.top>60)e.target.classList.add('rise')
+  }})
+ },{rootMargin:'0px 0px -4% 0px'})
+ document.querySelectorAll('.study,.more,.job,.section-head,#work>h2,.aboutgrid>div,.contact>div,.article section,.metric').forEach(el=>io.observe(el))
+}
+const header=document.querySelector('.site-header')
+const links=[...document.querySelectorAll('#navlinks a[href^="#"]')]
+const sections=links.map(a=>document.getElementById(a.hash.slice(1)))
+let queued=false
+function update(){
+ queued=false
+ const max=document.documentElement.scrollHeight-innerHeight
+ header.style.setProperty('--progress',Math.min(1,Math.max(0,scrollY/Math.max(1,max))))
+ if(!links.length)return
+ let active=0
+ sections.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<=innerHeight*.32)active=i})
+ if(scrollY>=max-3)active=location.hash==='#about'&&sections[3].getBoundingClientRect().top>=60?3:links.length-1
+ links.forEach((a,i)=>{if(i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+}
+function queue(){if(!queued){queued=true;requestAnimationFrame(update)}}
+for(const event of ['scroll','resize','hashchange','pageshow'])addEventListener(event,queue,{passive:true})
+update()
+})()
+</script>
+<script>
+(()=>{const root=document.querySelector('.walk'),q=s=>root.querySelector(s),all=s=>root.querySelectorAll(s),qty=q('#qty'),money=x=>'₹'+x.toLocaleString('en-IN');
+function updateCost(){const n=+qty.value,k=n<=10?0:n<=100?1:2,rate=[1000,950,900][k];q('#count').textContent=n;all('.rates span').forEach((el,i)=>el.classList.toggle('active',i===k));q('#total').textContent=n+' × '+money(rate)+' = '+money(n*rate)}
+all('[data-step]').forEach(b=>b.onclick=()=>{const k=+b.dataset.step;all('.panel').forEach((el,i)=>el.hidden=i!==k);all('.steps [data-step]').forEach((e,i)=>e.setAttribute('aria-pressed',i===k));if(!b.closest('.steps'))all('.steps [data-step]')[k].focus()});
+all('[data-qty]').forEach(b=>b.onclick=()=>{qty.value=b.dataset.qty;updateCost()});qty.oninput=updateCost;updateCost()})()
+</script></body></html>
